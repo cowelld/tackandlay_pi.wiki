@@ -10,7 +10,7 @@ There is always a port layline and a starboard layline extending from the next m
 
 Notes: 
 * The computed layline is affected by wind shifts, however stream (or current) and any obstructions are not factored into the computation of a layline.
-* A smart Layline which includes Set & Drift (Leeway & Current) calculations would be the next step in a "Sailor's Console" plugin.
+* A smart Layline which includes Set & Drift (Leeway & Current) calculations would be the next step in a "Sailor's Console" plugin, which would include optimum tacking angles, VMG, target boatspeed and optimum downwind tacking angles.
 * Laylines are useful at Race starts to avoid barging.
 * If the next mark is to leeward, the fastest course is generally to tack downwind at an optimum angle, dependent on the boat's polar diagram. In this case the laylines from the leeward mark would correspond to the optimum downwind tacking angle for the boat. 
 

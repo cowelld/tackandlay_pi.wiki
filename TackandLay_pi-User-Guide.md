@@ -11,7 +11,7 @@ Download the plugin from the Opencpn.org download website (or Opencpn Beta File 
 
 Then execute the tackandlay_pi.exe file and install into Opencpn4.2.0 or 4.2.1. Be sure that tackandlay_pi.dll landed in the proper opencpn/plugins folder (check the folder).
 
-**Enable TnL_pi and setup the Polar File under Preferences.**
+**Enable TnL_pi and set the Polar File to use under Preferences.**
 
 From inside OpenCPN select Options > Plugins > Find the TnL plugin and "Enable" it. Then select "Preferences" and a file browser window will immediately pop up and prompt you for the location of the Polar file you wish to use (See 1st screenshot). 
 ![Options-Preference-Polar-File-Browse](http://www.cruisersforum.com/forums/attachment.php?attachmentid=121793&d=1459460319)
@@ -19,21 +19,18 @@ From inside OpenCPN select Options > Plugins > Find the TnL plugin and "Enable" 
 Select one of the polar files you downloaded. Once the polar file is selected the Polar graphic should appear in a window (see 2nd screenshot). Now hit "OK" in the Options menu to go back the the main program.
 ![Options-Preferences-Polar-Diagram](http://www.cruisersforum.com/forums/attachment.php?attachmentid=121794&d=1459460319)
 
-**Nmea Data from Instruments is required**
+**Nmea Data from Instruments is required for the plugin**
 
-Make sure that your instrument data (Wind, GPS cog/sog, Speed thru the water and Heading) are being received by OpenCPN in the 0183Nmea Connection. Check this by going to  Options > Connections > Show Nmea. There should be a steady stream of sentences of these types. See the OpenCPN User Manual Options > Connections and your Instrument Manuals to resolve any problems with Nmea Data
-
-
+Make sure that your instrument data (Wind, GPS Cog/Sog, Speed thru the water and Heading) are being received by OpenCPN in the 0183Nmea Connection. Check this by going to  Options > Connections > Show Nmea. There should be a steady stream of sentences of these types. See the OpenCPN User Manual Options > Connections and your Instrument Manuals to resolve any problems with Nmea Data
 
 Now start the TnL plugin by clicking on the TnL toolbar icon. A graphic of the boat in a circle should pop up with an indicator for Wind (do not know if it is True or Apparent). Also the boat should show two laylines that are green or cyan or black at different times, along with a wind feather. (See the 3rd screenshot).
 ![Toolbar-TnL-Right-click-Set-Race-Mark](http://www.cruisersforum.com/forums/attachment.php?attachmentid=121795&d=1459460319)
 
-
 Next "Set Race Mark" by hovering the mouse in an appropriate location, Right Click and select "Set Race Mark".
 (See the 3rd screenshot for the popup menu). This Race mark can be reset in a different location using the same Right-Click selection.
 
-
 **Testing Setup**
+
 For testing purposes, you must install VDR_pi (Voyage Data Recorder/Player) and "play" a nmea file, to provide data if you are not providing an active stream of nmea boat data to OpenCPN. Install and enable VDR_pi and start the plugin by hitting the "Play" icon and selecting the Hartmut-Netherlands-Leg1.txt for example. Once the file is being played you should see Own boat moving (in the Netherlands-Merkermeer area) and a progress file being displayed. Speed up playing of the file with the speed slider. Check that there is a steady stream of nmea data recieved by OpenCPN by using Options > Connections > Show Nmea window. Next turn off the AIS data to simplify the screen, by selecting Menubar dropdown uncheck "Show AIS targets".
 
 ===

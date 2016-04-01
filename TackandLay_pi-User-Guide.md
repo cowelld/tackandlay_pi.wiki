@@ -1,7 +1,9 @@
 **What is the purpose of Tack and Layline Plugin?**
+
 This plugin is intended to help sailors optimize their upwind and downwind tacks, course and speed to the mark and to provide guidance when to tack "on the layline" for the mark. 
 
 **What is a Layline?**
+
 A Layline is an imaginary straight line (or bearing) extending from the next mark to indicate the optimum course a boat should be able to sail on the one tack in order to pass to the windward side of the mark. There is always a port layline and a starboard layline extending from the next mark. If a boat tacks onto the layline headed towards the next mark, it can just make the mark at the optimum pointing angle. If it goes beyond the layline, it's sailed too far or overstood the mark. The two laylines (coming from the next mark) form a cone in which a boat should normally stay.
 Note: The computed layline is affected by wind shifts, however stream (or current) and any obstructions are not factored into the computation of a layline. 
 

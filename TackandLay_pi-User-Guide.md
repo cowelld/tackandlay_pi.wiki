@@ -51,5 +51,3 @@ Dominig has been improving Dave's plugin and it is now working for Windows users
 Thank you again.
 
 This is a Beta, and there are still some things needed but on my machines when an appropriate VDR nmea file is played it is showing laylines. I am not yet sure if the math for the laylines is correct, as I need to find a nmea recording that has a boat tacking upwind. Also it would help greatly if the VDR_pi player controls were improved so that we could select where to start playing the file on the progress bar and be able to continue to select the start location...
-
-Anyway, here is a first description of how to use the TackandLay_pi Plugin.

@@ -22,7 +22,7 @@ Notes:
 
 Download the plugin from the Opencpn.org download website (or Opencpn Beta File Thingie [OpenCPN Beta File Thingie](https://tgp-architects.com/files/) rguser rgpass First check the SHA258 for the file to be sure it is orginal. Also while you are on OpenCPN Beta File Thingie look under "Home/Polar Files/Polars" and download one or two polars for your use with the TackandLay_pi plugin. Also download the file Hartmut-Netherlands-Leg1.txt and Hartmut-Netherlands-Leg2.txt from the Nmea directory. Save these files to a directory you can access from Opencpn.
 
-Then execute the tackandlay_pi.exe file and install into Opencpn4.2.0 or 4.2.1. Be sure that tackandlay_pi.dll landed in the proper opencpn/plugins folder (check the folder).
+Then install tackandlay_pi into Opencpn4.2.0 or 4.2.1. Be sure that tackandlay_pi.dll landed in the proper opencpn/plugins folder (check the folder).
 
 **Enable TnL_pi and set the Polar File to use under Preferences.**
 

@@ -35,6 +35,8 @@ Make sure that your instrument data (Wind, GPS Cog/Sog, Speed thru the water and
 Now start the TnL plugin by clicking on the TnL toolbar icon. A graphic of the boat in a circle should pop up with an indicator for Wind (do not know if it is True or Apparent). Also the boat should show two laylines that are green or cyan or black at different times, along with a wind feather. (See the 3rd screenshot).
 ![Toolbar-TnL-Right-click-Set-Race-Mark](http://www.cruisersforum.com/forums/attachment.php?attachmentid=121795&d=1459460319)
 
+**Set Race Mark**
+
 Next "Set Race Mark" by hovering the mouse in an appropriate location, Right Click and select "Set Race Mark".
 (See the 3rd screenshot for the popup menu). This Race mark can be reset in a different location using the same Right-Click selection.
 

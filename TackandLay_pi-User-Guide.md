@@ -9,9 +9,9 @@ A Layline is an imaginary straight line (or bearing) extending from the next mar
 There is always a port layline and a starboard layline extending from the next mark. If a boat tacks onto the layline headed towards the next mark, it can just make the mark at the optimum pointing angle. If it goes beyond the layline, it's sailed too far or overstood the mark. The two laylines (coming from the next mark) form a cone in which a boat should normally stay.
 
 Notes: 
-1. The computed layline is affected by wind shifts, however stream (or current) and any obstructions are not factored into the computation of a layline.
-1. Laylines are useful at Race starts to avoid barging.
-1. If the next mark is to leeward, the fastest course is generally to tack downwind at an optimum angle, dependent on the polar diagram. In this case the laylines from the leeward mark would correspond to the optimum downwind tacking angle for the boat. 
+* 1. The computed layline is affected by wind shifts, however stream (or current) and any obstructions are not factored into the computation of a layline.
+* 2. Laylines are useful at Race starts to avoid barging.
+* 3. If the next mark is to leeward, the fastest course is generally to tack downwind at an optimum angle, dependent on the polar diagram. In this case the laylines from the leeward mark would correspond to the optimum downwind tacking angle for the boat. 
 
 **Windows Installation**
 

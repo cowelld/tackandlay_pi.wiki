@@ -1,6 +1,6 @@
 **What is the purpose of Tack and Layline Plugin?**
 
-This plugin is intended to help sailors optimize their upwind and downwind tacks, course and speed to the mark and to provide guidance when to tack "on the layline" for the mark. 
+This plugin is intended to help sailors optimize their upwind and downwind tacks, speed and course to the next mark and to provide guidance when to tack "on the layline" for the mark. 
 
 **What is a Layline?**
 

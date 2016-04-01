@@ -40,20 +40,12 @@ Now start the TnL plugin by clicking on the TnL toolbar icon. A graphic of the b
 Next "Set Race Mark" by hovering the mouse in an appropriate location, Right Click and select "Set Race Mark".
 (See the 3rd screenshot for the popup menu). This Race mark can be reset in a different location using the same Right-Click selection.
 
-**Testing Setup**
+**Testing Setup without access to Instrument Data**
 
-For testing purposes, you must install VDR_pi (Voyage Data Recorder/Player) and "play" a nmea file, to provide data if you are not providing an active stream of nmea boat data to OpenCPN. Install and enable VDR_pi and start the plugin by hitting the "Play" icon and selecting the Hartmut-Netherlands-Leg1.txt for example. Once the file is being played you should see Own boat moving (in the Netherlands-Merkermeer area) and a progress file being displayed. Speed up playing of the file with the speed slider. Check that there is a steady stream of nmea data recieved by OpenCPN by using Options > Connections > Show Nmea window. Next turn off the AIS data to simplify the screen, by selecting Menubar dropdown uncheck "Show AIS targets".
+For testing purposes, when away from the boat, you must install VDR_pi (Voyage Data Recorder/Player) and "play" a nmea file, to provide data if you are not providing an active stream of nmea boat data to OpenCPN. Install and enable VDR_pi and start the plugin by hitting the "Play" icon and selecting the Hartmut-Netherlands-Leg1.txt for example. Once the file is being played you should see Own boat moving (in the Netherlands-Merkermeer area) and a progress file being displayed. Speed up playing of the file with the speed slider. Check that there is a steady stream of nmea data recieved by OpenCPN by using Options > Connections > Show Nmea window. Next turn off the AIS data to simplify the screen, by selecting Menubar dropdown uncheck "Show AIS targets".
 
 
 ***
-
-
-**Notes:** I have not figured out what data the plugin is using or what formulas, to create the laylines. On this machine the laylines seem to be closer together, however the wind always seems to be downwind with the nmea files I am using and I am not at all sure the laylines are acting correctly yet. However these are just improvements in the math that may be needed. For some reason on the other machine I was getting laylines that made more sense to me.
-
-We also need to determine which data is being used. GPS or Speedo and Heading, True or Apparent Wind, etc. and exactly what the math should be.
-
-Rick Gleason 
-
 **Note**
 Dominig has been improving Dave's plugin and it is now working for Windows users.
 Thank you again.

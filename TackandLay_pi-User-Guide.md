@@ -52,4 +52,4 @@ For testing purposes, when away from the boat, you must install VDR_pi (Voyage D
 
 ***
 **Note**
-Thank you to Dominig who has been improving Dave's plugin.
+Thank you to Dominig who has made vast improvements to Dave's plugin.
